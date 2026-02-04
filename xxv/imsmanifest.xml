@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_5kGqocWfb3z_course_id" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Μετατροπή προτάσεων          Διαμαντής Χαράλαμπος, http://daskalemata.weebly.com</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Μετατροπή_προτάσεων__________Διαμαντής_Χαράλαμπος,_http://daskalemata.weebly.com_ORG">
+    <organization identifier="Μετατροπή_προτάσεων__________Διαμαντής_Χαράλαμπος,_http://daskalemata.weebly.com_ORG">
+      <title>Μετατροπή προτάσεων          Διαμαντής Χαράλαμπος, http://daskalemata.weebly.com</title>
+      <item identifier="Μετατροπή_ονοματικών_,_ρηματικών_προτάσεων___Διαμαντής_Χαράλαμπος,_http://users.sch.gr/babisd_SCO" isvisible="true" identifierref="__5kGqocWfb3z_course_id_RES">
+        <title>Μετατροπή ονοματικών , ρηματικών προτάσεων   Διαμαντής Χαράλαμπος, http://users.sch.gr/babisd</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__5kGqocWfb3z_course_id_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5WpH1bjV26G_M_2074_2074_P_0_0_6306_4574.png" />
+      <file href="mobile/5lya7oTaHWA6FjNkH0k0F9{Width=700, Height=520}Light.jpg" />
+      <file href="mobile/6lPd9zasrqG_M_732_732.png" />
+      <file href="mobile/5VNCblxxrCm_80.jpg" />
+      <file href="mobile/5hruy7izHyw_80.jpg" />
+      <file href="mobile/6qJigtga8UB_80.jpg" />
+      <file href="mobile/6c4mHVj9SkI_80.jpg" />
+      <file href="meta.xml" />
+      <file href="story_content/url.png" />
+      <file href="story_content/user.js" />
+      <file href="mobile/Shape69v4k4o5rFV.png" />
+      <file href="mobile/Shape6ShGHu4HZlZ.png" />
+      <file href="mobile/Shape6OXajnn2IAU.png" />
+      <file href="mobile/Shape6oTbE7gAUZ0.png" />
+      <file href="mobile/Shape6Iq5BxXCtls.png" />
+      <file href="mobile/Shape5cQi4RGSo4g.png" />
+      <file href="mobile/Shape6NovpaSaWgI.png" />
+      <file href="mobile/Shape6QP1zePA6mk.png" />
+      <file href="mobile/Shape5kxgJtNHz3q.png" />
+      <file href="mobile/Shape6HOqbaR7w9Z.png" />
+      <file href="mobile/Shape6aPwVaUQv0N.png" />
+      <file href="mobile/Shape5fVIt63fzt9.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5aDszEMciYe.js" />
+      <file href="html5/data/js/5loHLWwy12Y.js" />
+      <file href="html5/data/js/6DOqv7OskaE.js" />
+      <file href="html5/data/js/6gRMuMkIeae.js" />
+      <file href="html5/data/js/6lLJ3KzlksN.js" />
+      <file href="html5/data/js/6lNjXNwJqEe.js" />
+      <file href="html5/data/js/6MWdrbTVXfW.js" />
+      <file href="html5/data/js/6Zzai0mtYOc.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
